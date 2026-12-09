@@ -1,4 +1,7 @@
-![Nordakademie Logo](./resources/logoNA.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fachschaft-Informatik-Nordakademie/Assets/main/logo/FSINF_dark_bg_long_transparent.png">
+  <img alt="Fachschaft Informatik Logo" src="https://raw.githubusercontent.com/Fachschaft-Informatik-Nordakademie/Assets/main/logo/FSINF_light_bg_long_transparent.png" height="120">
+</picture>
 # Faculty of Computer Science at the Nordakademie University of Applied Sciences
 
 ## Projects
